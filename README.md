@@ -1,3 +1,5 @@
+Hi, I'm Elliot Online know as Zero/Zaro :)
+
 # :wave: The Basics of Git and GitHub 
 
 ## 🤓 Course overview and learning outcomes 
